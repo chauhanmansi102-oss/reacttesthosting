@@ -1,6 +1,5 @@
 import React from "react";
-import ProductComp from "./ProductComponent/ProductComp";
-
+import ProductComp from "./ProductComp";
 const Products = () => {
   return (
     <>
